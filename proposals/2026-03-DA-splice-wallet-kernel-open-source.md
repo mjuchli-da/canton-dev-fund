@@ -1,4 +1,4 @@
-# Development Fund Proposal for Maintenance of Splice Wallet Kernel Open Source
+# Development Fund Proposal for Maintenance of Canton Network Wallet Open Source
 
 | Field | Value |
 | :---- | :---- |
