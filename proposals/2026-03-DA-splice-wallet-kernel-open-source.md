@@ -13,7 +13,7 @@
 
 ## **Abstract**
 
-This proposal outlines a grant for Digital Asset to continue its role as the primary maintainer of the Wallet Open Source repository. It requests a recurring monthly grant of 1’250’000 Canton Coin (CC) to support the ongoing engineering efforts required to ensure the security and stability of open source wallet tooling for Canton Network as developed in the Canton Network Wallet project, and allow for its efficient evolution. The specific components include, but are not limited to the wallet SDK, dApp SDK, dApp API standards, Core Modules, Wallet Gateway (Remote and Browser Extension), and Portfolio- and Example dApp components. This proposal establishes a single, recurring "maintenance" milestone commencing in January 2027.
+This proposal outlines a grant for Digital Asset to continue its role as the primary maintainer of the Wallet Open Source repository. It requests a recurring monthly grant of 1’650’000 Canton Coin (CC) to support the ongoing engineering efforts required to ensure the security and stability of open source wallet tooling for Canton Network as developed in the Canton Network Wallet project, and allow for its efficient evolution. The specific components include, but are not limited to the wallet SDK, dApp SDK, dApp API standards, Core Modules, Wallet Gateway (Remote and Browser Extension), Portfolio- and Example dApp, and a future decentralized party manager component. This proposal establishes a single, recurring "maintenance" milestone commencing in January 2027.
 
 Major upgrades to the covered components and new feature development are out of scope for this maintenance grant and will be proposed in separate CIPs.
 
@@ -74,8 +74,8 @@ The Tech & Ops Committee (or the Core Contributor Group) can evaluate the comple
 
 ### **3\. Funding**
 
-* **Funding Request:** 1’250’000 Canton Coin (CC) per month. This covers:  
-  * Approximately 1.5 senior full time engineers working on the code base.  
+* **Funding Request:** 1’650’000 Canton Coin (CC) per month. This covers:  
+  * Approximately 2 senior full time engineers working on the code base.  
   * All related Test, Repo, CI/CD, and Release infrastructure costs and infrastructure engineering.  
 * **Payment Schedule:** By default, funding is released on a monthly basis, at the end of each month. Should committee members challenge Digital Asset’s performance with respect to the Acceptance Criteria, the voting members may proactively vote to delay payment until a decision is reached.  
 * **Renewal:** Improvements and services are assessed on a quarterly cycle. This grant is expected to renew quarterly upon satisfactory review of the Acceptance Criteria by the Tech & Ops committee for the preceding quarter.  
